@@ -19,13 +19,13 @@ Profesional enfocado en análisis de datos, optimización de procesos y gestión
 
 ## 🛠️ Tecnologías
 
+![SAP](https://img.shields.io/badge/SAP-0FAAFF?logo=sap&logoColor=white)
 ![Power BI](https://img.shields.io/badge/PowerBI-yellow)
 ![SQL](https://img.shields.io/badge/SQL-blue)
 ![Excel](https://img.shields.io/badge/Excel-green)
 ![CSharp](https://img.shields.io/badge/CSharp-purple)
 ![Python](https://img.shields.io/badge/Python-blue)
-![Python](https://img.shields.io/badge/Python-blue)
-![SAP](https://img.shields.io/badge/SAP-0FAAFF?logo=sap&logoColor=white)
+
 ---
 
 ## 📂 Proyectos Destacados
