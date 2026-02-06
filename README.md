@@ -35,7 +35,7 @@ Profesional enfocado en análisis de datos, optimización de procesos y gestión
 🔹 Reportes operativos diarios  
 🔹 Análisis de productividad
 
-*(Agrega aquí enlaces a tus repositorios)*
+
 
 ---
 
@@ -48,8 +48,8 @@ Profesional enfocado en análisis de datos, optimización de procesos y gestión
 ## 📬 Contacto
 
 📍 El Salvador  
-💼 LinkedIn: (agregar cuando tengas)  
-📧 Email: (opcional)
+💼 LinkedIn:   
+📧 Email: (henryperaltadev@outlook.com)
 
 ---
 
