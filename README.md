@@ -24,7 +24,8 @@ Profesional enfocado en análisis de datos, optimización de procesos y gestión
 ![Excel](https://img.shields.io/badge/Excel-green)
 ![CSharp](https://img.shields.io/badge/CSharp-purple)
 ![Python](https://img.shields.io/badge/Python-blue)
-
+![Python](https://img.shields.io/badge/Python-blue)
+![SAP](https://img.shields.io/badge/SAP-0FAAFF?logo=sap&logoColor=white)
 ---
 
 ## 📂 Proyectos Destacados
